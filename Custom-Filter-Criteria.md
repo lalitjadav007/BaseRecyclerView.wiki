@@ -1,0 +1,1 @@
+override `fun searchCriteria(searchText: String, it: T): Boolean` to enable search of filter functionality
